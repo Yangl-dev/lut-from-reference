@@ -37,8 +37,8 @@ Then start a new Claude Code session.
 Nothing else to install, not even Node.js.
 
 1. Download [lut-from-reference.mcpb](https://github.com/Yangl-dev/lut-from-reference/releases/latest/download/lut-from-reference.mcpb).
-2. In Claude Desktop, open Settings > Desktop app and click Manage next to Extensions. In older versions, open Settings > Extensions.
-3. Click Advanced settings, then Install Extension under Extension Developer, and choose the file you downloaded.
+2. Double-click the downloaded file. Claude Desktop shows an install window: click Install.
+3. If no window appears, open Settings > Desktop app in Claude Desktop and click Manage next to Extensions (in older versions, Settings > Extensions). Click Advanced settings, then Install Extension under Extension Developer, and choose the file.
 
 ### Codex
 
@@ -134,7 +134,7 @@ What it cannot control is the chat itself. A picture you paste or attach there g
 - macOS 27.3 on Apple silicon, with Node.js 18.20 and 24.13.
 - Claude Code 2.1.319: installed with the commands above, and the tool run from the installed copy.
 - Codex 0.140 (alpha): added with the commands above. Codex started the tool and made a LUT with it.
-- Claude Desktop: the file passes the official bundle check, and the tool inside it works in the official MCP test clients. Clicking through the install in Claude Desktop itself has not been tested yet.
+- Claude Desktop 19.39 on macOS 27.3: installed by opening the downloaded file and clicking Install. Claude started the tool with its built-in Node.js and listed both of its tools. The Settings route above has not been tried.
 - The .cube file: FFmpeg and OpenColorIO load it and show the same colors as the preview. So does DaVinci Resolve Studio 21.0.2, where it was loaded through the scripting interface, not by clicking: 99 percent of the graded frame is within 1 level out of 255 of the preview, and nothing is more than 5 off. It has not been opened in Premiere, Final Cut Pro or CapCut yet.
 - Windows and Linux: not tested yet.
 
