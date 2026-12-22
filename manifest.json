@@ -1,0 +1,32 @@
+{
+  "manifest_version": "0.3",
+  "name": "lut-from-reference",
+  "display_name": "LUT from reference",
+  "version": "0.1.0",
+  "description": "Make a color-grading LUT (.cube) from a reference image and preview it on your own footage.",
+  "long_description": "Tell your assistant which picture has the look you want and where your own footage is. You get a 33-point .cube file for your editor and a before/after picture of one frame.\n\nEverything runs on your computer. The tool returns file paths and numbers to the assistant, not pictures.\n\nNot affiliated with Anthropic or OpenAI.",
+  "author": { "name": "Yangl-dev", "url": "https://github.com/Yangl-dev" },
+  "repository": { "type": "git", "url": "https://github.com/Yangl-dev/lut-from-reference.git" },
+  "homepage": "https://github.com/Yangl-dev/lut-from-reference",
+  "documentation": "https://github.com/Yangl-dev/lut-from-reference#readme",
+  "support": "https://github.com/Yangl-dev/lut-from-reference/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"]
+    }
+  },
+  "tools": [
+    { "name": "make_lut", "description": "Make a .cube LUT from a reference picture or a look in words, and save a before/after preview." },
+    { "name": "preview_lut", "description": "Preview an existing .cube file on one frame of your footage." }
+  ],
+  "keywords": ["lut", "cube", "color grading", "video", "photo"],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=18.0.0" }
+  }
+}

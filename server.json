@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Yangl-dev/lut-from-reference",
+  "title": "LUT from reference",
+  "description": "Make a color-grading LUT (.cube) from a reference image and preview it on your own footage.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Yangl-dev/lut-from-reference",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Yangl-dev/lut-from-reference/releases/download/v0.1.0/lut-from-reference.mcpb",
+      "fileSha256": "e81caf7fbda1cdfaed8e91a642df5ed8ad24a3c3ba27918edd1376edbd1e89bc",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

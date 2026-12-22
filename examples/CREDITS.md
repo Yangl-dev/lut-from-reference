@@ -1,0 +1,20 @@
+# Picture credits
+
+All ten photographs are dedicated to the public domain by their authors under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). They were published on Unsplash before June 5, 2017, when [the Unsplash license](https://web.archive.org/web/20170502220910/https://unsplash.com/license) was CC0 for all photos, and are kept with that license on Wikimedia Commons.
+
+They were converted to sRGB where needed, resized to 1280 pixels wide, and saved without camera data. Their colors were not edited.
+
+| File | Author | Source | First published | License |
+|---|---|---|---|---|
+| [reference-blue-coast.jpg](reference-blue-coast.jpg) | Pierre Bouillot | [Black sand coastline, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Black_sand_coastline_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/QlCNwrdd_iA), 2015-08-09 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [reference-mossy-forest.jpg](reference-mossy-forest.jpg) | Matthew Murphy | [Verdant mossy trees, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Verdant_mossy_trees_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/hSVAoeksQ7c), 2015-05-30 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [reference-golden-sunset.jpg](reference-golden-sunset.jpg) | Chris Brignola | [Golden Gate Sunset, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden_Gate_Sunset._%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/n7n-nkadHRM), 2014-07-09 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-fruit-stand.jpg](footage-fruit-stand.jpg) | Igor Ovsyannykov | [Street Fruit Seller at work, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Street_Fruit_Seller_at_work_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/I3zTXc6XIOc), 2017-01-22 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-park-walk.jpg](footage-park-walk.jpg) | Alice Donovan Rouse | [Strolling through Boston, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strolling_through_Boston_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/FTQx-1sOb4w), 2016-09-14 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-blueberries.jpg](footage-blueberries.jpg) | andrew welch | [Handful of Blueberries, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Handful_of_Blueberries_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/i5Crg4KLblY), 2016-08-01 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-mountain.jpg](footage-mountain.jpg) | Joshua Earle | [Hiking in the Dolomites, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiking_in_the_Dolomites_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/8MbdD0pHXGY), 2016-08-02 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-kitchen.jpg](footage-kitchen.jpg) | Mike Petrucci | [Preparing Ingredients, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Preparing_Ingredients_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/tUh95ZFdZN4), 2016-01-14 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-street.jpg](footage-street.jpg) | Tania Malréchauffé | [Streetview, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Streetview_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/l6TVzMmINLE), 2014-11-28 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [footage-workshop.jpg](footage-workshop.jpg) | Ian Schneider | [Woodworker in a workshop, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woodworker_in_a_workshop_%28Unsplash%29.jpg) | [Unsplash](https://unsplash.com/photos/IQbC4VU4YPQ), 2016-05-12 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+[before-after.jpg](before-after.jpg) is the preview the tool made from `reference-golden-sunset.jpg` and `footage-mountain.jpg` with its default settings: reference, original, result. It was saved as JPEG to load faster, and not edited.

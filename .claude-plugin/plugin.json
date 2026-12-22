@@ -1,0 +1,11 @@
+{
+  "name": "lut-from-reference",
+  "displayName": "LUT from reference",
+  "version": "0.1.0",
+  "description": "Make a color-grading LUT (.cube) from a reference image and preview it on your own footage. Runs on your computer.",
+  "author": { "name": "Yangl-dev", "url": "https://github.com/Yangl-dev" },
+  "homepage": "https://github.com/Yangl-dev/lut-from-reference",
+  "repository": "https://github.com/Yangl-dev/lut-from-reference",
+  "license": "MIT",
+  "keywords": ["lut", "cube", "color-grading", "video", "photo", "davinci-resolve", "premiere", "final-cut-pro", "capcut"]
+}

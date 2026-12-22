@@ -1,0 +1,39 @@
+name: Pre-order the full version (no payment)
+description: Say whether you would buy the full version. It is not for sale yet and nothing is charged.
+title: "Pre-order: "
+labels: ["pre-order"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please do not post your email or any payment details.
+  - type: checkboxes
+    id: understand
+    attributes:
+      label: Before you start
+      options:
+        - label: I understand the full version is not for sale yet. Nothing is charged here and no payment details are asked.
+          required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Which editor and camera do you use?
+      placeholder: DaVinci Resolve, Sony A7 IV
+    validations:
+      required: true
+  - type: dropdown
+    id: buy
+    attributes:
+      label: "If the full version launches at $29 one-time, would you:"
+      options:
+        - Buy
+        - Maybe
+        - Not buy
+    validations:
+      required: true
+  - type: textarea
+    id: feature
+    attributes:
+      label: "Optional: which feature do you want most?"
+    validations:
+      required: false

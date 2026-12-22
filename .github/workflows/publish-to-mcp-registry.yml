@@ -1,0 +1,53 @@
+# Registers a released version in the official MCP Registry. Started by hand,
+# after the release is up. It signs in with GitHub's own identity token, so
+# there are no passwords or keys in this repository.
+name: Publish to MCP Registry
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.1
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Run the tests
+        run: npm test
+
+      - name: Check that the released file matches this source
+        run: |
+          node tools/build-mcpb.mjs
+          git diff --exit-code server.json
+          url=$(node -p "require('./server.json').packages[0].identifier")
+          curl --fail --silent --show-error --location --output released.mcpb "$url"
+          cmp released.mcpb dist/lut-from-reference.mcpb
+
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Get mcp-publisher and check its signature
+        run: |
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          curl --fail --silent --show-error --location --output "$archive" "$base_url/$archive"
+          curl --fail --silent --show-error --location --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar -xzf "$archive" mcp-publisher
+
+      - name: Sign in and publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

@@ -1,0 +1,13 @@
+{
+  "name": "lut-from-reference",
+  "version": "0.1.0",
+  "description": "Make a color-grading LUT (.cube) from a reference image and preview it on your own footage. Runs on your computer.",
+  "private": true,
+  "type": "module",
+  "bin": { "lut-from-reference-mcp": "server/index.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/Yangl-dev/lut-from-reference.git" },
+  "license": "MIT",
+  "author": "Yangl-dev"
+}

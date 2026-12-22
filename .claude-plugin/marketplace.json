@@ -1,0 +1,14 @@
+{
+  "name": "yangl-dev",
+  "owner": { "name": "Yangl-dev", "url": "https://github.com/Yangl-dev" },
+  "description": "Free tools for people who shoot and edit video.",
+  "plugins": [
+    {
+      "name": "lut-from-reference",
+      "source": "./",
+      "description": "Make a color-grading LUT (.cube) from a reference image and preview it on your own footage. Runs on your computer.",
+      "category": "design",
+      "keywords": ["lut", "color-grading", "video", "photo"]
+    }
+  ]
+}
