@@ -1,6 +1,6 @@
 # lut-from-reference
 
-Make a color-grading LUT from a reference image, right inside your AI assistant.
+Give it a picture whose colors you like. It gives you a color file (a LUT) that moves the colors of your own video toward that picture.
 
 ![Three pictures side by side: a sunset photo, a mountain shot in plain daylight, and the same mountain shot in the colors of the sunset photo](examples/before-after.jpg)
 
@@ -9,6 +9,7 @@ Make a color-grading LUT from a reference image, right inside your AI assistant.
 - Say "match the look of sunset.jpg" in Claude Code, Claude Desktop or Codex. You get a 33-point .cube file.
 - See a before/after preview on a frame from your own footage first.
 - Import the .cube into DaVinci Resolve, Premiere Pro, Final Cut Pro or CapCut.
+- It changes color and contrast only. It does not add film texture such as grain or halation.
 - The tool runs on your computer and does not upload your footage.
 
 Free and open source (MIT).
